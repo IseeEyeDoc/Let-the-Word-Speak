@@ -1,0 +1,1 @@
+Use this HTML file to do Personal Bible Study with minimal talking. Let the app do the teaching and you facilitate the process. A training module explains everything you need to know to use the software. 
